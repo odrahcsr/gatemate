@@ -9,11 +9,18 @@ GateMate is built for the ground up to assist your daily Airport needs. Get real
 
 ## Live flights
 
-With Node.js 24 installed and API credentials already configured in `Backend/.env`, run these commands from the project folder.
+With Node.js 24 installed, run these commands from the project folder.
 
 ```sh
 cd Backend
+cp -n .env.example .env
+open -e .env
+```
+
+Set `AERODATABOX_KEY` in `.env`. Optionally add `FR24_TOKEN` for aircraft tracking. Save the file, then start the server in the same Terminal window.
+
+```sh
 node --env-file=.env server.mjs
 ```
 
-Keep Terminal open while using the app.
+Leave Terminal open while using the app. Keep `.env` out of GitHub.
